@@ -20,7 +20,7 @@ public final class ClientRegistration {
 
     @SubscribeEvent
     public static void registerModels(final ModelRegistryEvent event) {
-        for (final Block block : new Block[] {ModBlocks.spatialLinkChamber, ModBlocks.spatialNetworkRelay}) {
+        for (final Block block : ModBlocks.getBlocks()) {
             ModelLoader.setCustomModelResourceLocation(Item.getItemFromBlock(block), 0,
                     new ModelResourceLocation(block.getRegistryName(), "inventory"));
         }

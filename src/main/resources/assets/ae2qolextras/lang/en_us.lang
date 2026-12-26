@@ -1,5 +1,6 @@
 tile.ae2qolextras.spatial_link_chamber.name=Spatial Link Chamber
 tile.ae2qolextras.spatial_network_relay.name=Spatial Network Relay
+tile.ae2qolextras.magnetic_chamber.name=Magnetic Chamber
 
 gui.ae2qolextras.teleport_inside=Dive in
 

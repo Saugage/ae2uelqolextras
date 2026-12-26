@@ -5,6 +5,7 @@ import com.ae2qolextras.block.ModBlocks;
 import com.ae2qolextras.item.ModItems;
 import com.ae2qolextras.part.ActivePlaneModels;
 import com.ae2qolextras.spatial.SpatialLinkRegistry;
+import com.ae2qolextras.tile.TileMagneticChamber;
 import net.minecraft.block.Block;
 import net.minecraft.item.Item;
 import net.minecraftforge.common.MinecraftForge;
@@ -54,5 +55,6 @@ public class AE2QOLExtras {
     @EventHandler
     public void serverStopping(FMLServerStoppingEvent event) {
         SpatialLinkRegistry.clear();
+        TileMagneticChamber.clear();
     }
 }

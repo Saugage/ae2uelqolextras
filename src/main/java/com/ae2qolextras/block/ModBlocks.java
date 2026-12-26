@@ -4,6 +4,7 @@ import appeng.core.CreativeTab;
 import appeng.core.features.IStackSrc;
 import appeng.tile.AEBaseTile;
 import com.ae2qolextras.Tags;
+import com.ae2qolextras.tile.TileMagneticChamber;
 import com.ae2qolextras.tile.TileSpatialLinkChamber;
 import com.ae2qolextras.tile.TileSpatialNetworkRelay;
 import net.minecraft.block.Block;
@@ -19,23 +20,31 @@ public final class ModBlocks {
 
     public static Block spatialLinkChamber;
     public static Block spatialNetworkRelay;
+    public static Block magneticChamber;
 
     private ModBlocks() {}
 
     public static void registerBlocks(final IForgeRegistry<Block> registry) {
         spatialLinkChamber = setup(new BlockSpatialLinkChamber(), "spatial_link_chamber");
         spatialNetworkRelay = setup(new BlockSpatialNetworkRelay(), "spatial_network_relay");
+        magneticChamber = setup(new BlockMagneticChamber(), "magnetic_chamber");
         registry.register(spatialLinkChamber);
         registry.register(spatialNetworkRelay);
+        registry.register(magneticChamber);
 
         registerTile(TileSpatialLinkChamber.class, "spatial_link_chamber", spatialLinkChamber);
         registerTile(TileSpatialNetworkRelay.class, "spatial_network_relay", spatialNetworkRelay);
+        registerTile(TileMagneticChamber.class, "magnetic_chamber", magneticChamber);
     }
 
     public static void registerItems(final IForgeRegistry<Item> registry) {
-        for (final Block block : new Block[] {spatialLinkChamber, spatialNetworkRelay}) {
+        for (final Block block : getBlocks()) {
             registry.register(new ItemBlock(block).setRegistryName(block.getRegistryName()));
         }
+    }
+
+    public static Block[] getBlocks() {
+        return new Block[] {spatialLinkChamber, spatialNetworkRelay, magneticChamber};
     }
 
     private static Block setup(final Block block, final String name) {

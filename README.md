@@ -30,6 +30,10 @@ A formation plane that works like an export bus, no need for a subnet anymore.
 Here is an example of constantly placing iron ore from the main net using vanilla AE2UEL vs the Active Formation Plane!
 ![example](examples/activeformationplane.png "Old vs New!")
 
+### Magnetic Chamber
+
+Based on the Crystal Resonance Generator from newer versions of AE2. Generates 20 AE/t for the network. Only one per network generates power, any extras do nothing (networks connected by a quartz fiber can still only have 1 magnetic chamber).
+
 ## Dependencies
 
 - [AE2 Unofficial Extended Life](https://github.com/AE2-UEL)- v0.56.7
@@ -51,7 +55,7 @@ Here is an example of constantly placing iron ore from the main net using vanill
 
 - The Spatial Link Chamber and Spatial Network Relay were designed and originally written by [kuba6000](https://github.com/kuba6000) for [GTNewHorizons/Applied-Energistics-2-Unofficial#1035](https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial/pull/1035). It is licensed under LGPL-3.0.
 - The ME Active Formation Plane was designed and originally written by [GlodBlock](https://github.com/GlodBlock) for [ExtendedAE](https://github.com/GlodBlock/ExtendedAE), which is licensed under LGPL-3.0.
-- [Applied Energistics 2](https://github.com/AppliedEnergistics/Applied-Energistics-2) and its [GTNH fork](https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial) are licensed under LGPL-3.0.
+- [Applied Energistics 2](https://github.com/AppliedEnergistics/Applied-Energistics-2) and its [GTNH fork](https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial) are licensed under LGPL-3.0. The Magnetic Chamber texture is derivative of AE2's energy cell texture.
 - Part of the Spatial Network Relay textures are from [AE2 Stuff Unofficial](https://github.com/AE2-UEL/ae2stuff). It is licensed under MIT.
 
 ## Development Notes
